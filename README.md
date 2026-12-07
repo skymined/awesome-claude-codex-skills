@@ -12,7 +12,7 @@
 ![Screenshot of All Skill Together](docs/screenshot.png)
 
 <!-- STATS:START -->
-**3,455 skills** (2,774 Claude · 681 Codex) from **40 source repos**, rescanned automatically every day. Last synced: 2026-12-06.
+**3,460 skills** (2,779 Claude · 681 Codex) from **40 source repos**, rescanned automatically every day. Last synced: 2026-12-07.
 <!-- STATS:END -->
 
 If you find this useful, **a star helps other people find it** — this is a small side project, not a company, so word of mouth (and the GitHub star graph) is basically the whole distribution strategy.
@@ -24,8 +24,8 @@ If you find this useful, **a star helps other people find it** — this is a sma
 | --- | ---: | --- |
 | 💻 Coding & Dev | 724 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=coding) |
 | ✨ Other | 626 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=other) |
-| 🎨 Design | 323 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=design) |
-| 📈 Stocks & Trading | 237 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=stocks) |
+| 🎨 Design | 321 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=design) |
+| 📈 Stocks & Trading | 241 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=stocks) |
 | ⚡ Productivity | 220 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=productivity) |
 | 📊 Data & Analytics | 172 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=data) |
 | 🛠️ DevOps & Infra | 165 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=devops) |
@@ -35,9 +35,9 @@ If you find this useful, **a star helps other people find it** — this is a sma
 | 🧬 Science & Research | 95 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=science) |
 | ✍️ Writing | 93 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=writing) |
 | 📄 Docs & Office | 81 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=docs) |
+| 🔍 Research & Learning | 66 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=research) |
 | 📣 Marketing | 65 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=marketing) |
-| 🔍 Research & Learning | 64 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=research) |
-| 🤝 Sales | 55 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=sales) |
+| 🤝 Sales | 56 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=sales) |
 | 🗂️ Project Management | 49 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=pm) |
 | 🔎 SEO | 36 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=seo) |
 | 💬 Communication | 23 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=communication) |
@@ -89,10 +89,10 @@ The biggest categories split into subcategories on the site (pick one category t
 <summary>📈 Stocks & Trading</summary>
 
 - Fundamental & Filings (68) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=stocks&subcategory=fundamental-research)
-- Backtesting & Screening (47) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=stocks&subcategory=backtesting-screening)
+- Backtesting & Screening (49) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=stocks&subcategory=backtesting-screening)
 - Technical Analysis (18) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=stocks&subcategory=technical-analysis)
+- Options & Derivatives (17) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=stocks&subcategory=options-derivatives)
 - Portfolio & Risk (16) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=stocks&subcategory=portfolio-risk)
-- Options & Derivatives (15) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=stocks&subcategory=options-derivatives)
 - Korean Market (3) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=stocks&subcategory=korean-market)
 - Market Data & Brokers (1) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=stocks&subcategory=market-data-broker)
 
@@ -192,19 +192,19 @@ The biggest categories split into subcategories on the site (pick one category t
 </details>
 
 <details>
+<summary>🔍 Research & Learning</summary>
+
+- Academic Research (25) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=research&subcategory=academic-research)
+- Market Research (4) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=research&subcategory=market-research)
+
+</details>
+
+<details>
 <summary>📣 Marketing</summary>
 
 - Social Media (9) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=marketing&subcategory=social-media)
 - Ad Campaigns (6) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=marketing&subcategory=ad-campaigns)
 - Content Marketing (1) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=marketing&subcategory=content-marketing)
-
-</details>
-
-<details>
-<summary>🔍 Research & Learning</summary>
-
-- Academic Research (25) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=research&subcategory=academic-research)
-- Market Research (4) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=research&subcategory=market-research)
 
 </details>
 
