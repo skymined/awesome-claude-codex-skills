@@ -12,7 +12,7 @@
 ![Screenshot of All Skill Together](docs/screenshot.png)
 
 <!-- STATS:START -->
-**3,491 skills** (2,784 Claude · 707 Codex) from **40 source repos**, rescanned automatically every day. Last synced: 2026-12-15.
+**3,491 skills** (2,784 Claude · 707 Codex) from **40 source repos**, rescanned automatically every day. Last synced: 2026-12-16.
 <!-- STATS:END -->
 
 If you find this useful, **a star helps other people find it** — this is a small side project, not a company, so word of mouth (and the GitHub star graph) is basically the whole distribution strategy.
@@ -22,9 +22,9 @@ If you find this useful, **a star helps other people find it** — this is a sma
 <!-- CATEGORY_TABLE:START -->
 | Category | Skills | |
 | --- | ---: | --- |
-| 💻 Coding & Dev | 733 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=coding) |
+| 💻 Coding & Dev | 732 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=coding) |
 | ✨ Other | 627 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=other) |
-| 🎨 Design | 317 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=design) |
+| 🎨 Design | 318 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=design) |
 | 📈 Stocks & Trading | 260 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=stocks) |
 | ⚡ Productivity | 220 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=productivity) |
 | 📊 Data & Analytics | 171 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=data) |
