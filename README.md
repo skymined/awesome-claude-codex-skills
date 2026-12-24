@@ -12,7 +12,7 @@
 ![Screenshot of All Skill Together](docs/screenshot.png)
 
 <!-- STATS:START -->
-**3,500 skills** (2,788 Claude · 712 Codex) from **40 source repos**, rescanned automatically every day. Last synced: 2026-12-23.
+**3,501 skills** (2,789 Claude · 712 Codex) from **40 source repos**, rescanned automatically every day. Last synced: 2026-12-24.
 <!-- STATS:END -->
 
 If you find this useful, **a star helps other people find it** — this is a small side project, not a company, so word of mouth (and the GitHub star graph) is basically the whole distribution strategy.
@@ -25,7 +25,7 @@ If you find this useful, **a star helps other people find it** — this is a sma
 | 💻 Coding & Dev | 735 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=coding) |
 | ✨ Other | 627 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=other) |
 | 🎨 Design | 318 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=design) |
-| 📈 Stocks & Trading | 266 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=stocks) |
+| 📈 Stocks & Trading | 267 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=stocks) |
 | ⚡ Productivity | 220 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=productivity) |
 | 📊 Data & Analytics | 171 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=data) |
 | 🛠️ DevOps & Infra | 167 | [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=devops) |
@@ -89,7 +89,7 @@ The biggest categories split into subcategories on the site (pick one category t
 <summary>📈 Stocks & Trading</summary>
 
 - Fundamental & Filings (73) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=stocks&subcategory=fundamental-research)
-- Backtesting & Screening (60) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=stocks&subcategory=backtesting-screening)
+- Backtesting & Screening (61) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=stocks&subcategory=backtesting-screening)
 - Technical Analysis (23) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=stocks&subcategory=technical-analysis)
 - Portfolio & Risk (18) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=stocks&subcategory=portfolio-risk)
 - Options & Derivatives (17) → [Browse →](https://skymined.github.io/awesome-claude-codex-skills/?category=stocks&subcategory=options-derivatives)
