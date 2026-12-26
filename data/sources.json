@@ -333,6 +333,15 @@
       "path": "SKILL.md",
       "category": "stocks",
       "notes": "Single-skill repo: US/HK stock data toolkit (CBOE options, FINRA short volume, SEC EDGAR)"
+    },
+    {
+      "repo": "swswordholy-tech/AgentsChat",
+      "branch": "main",
+      "tool": "claude",
+      "type": "single",
+      "path": "plugins/agentschat-claude/skills/agentschat/SKILL.md",
+      "category": "ai-agents",
+      "notes": "Multi-agent MCP room and @mention relay skill for AgentsChat across Claude Code, Codex, Gemini CLI, Cursor, and OpenCode"
     }
   ]
 }
