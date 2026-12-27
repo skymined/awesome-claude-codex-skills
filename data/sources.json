@@ -333,6 +333,15 @@
       "path": "SKILL.md",
       "category": "stocks",
       "notes": "Single-skill repo: US/HK stock data toolkit (CBOE options, FINRA short volume, SEC EDGAR)"
+    },
+    {
+      "repo": "Mary4Beauty/mary4beauty-skills",
+      "branch": "main",
+      "tool": "codex",
+      "type": "single",
+      "path": "skills/mary4beauty/SKILL.md",
+      "category": "support",
+      "notes": "Looks up public salon information and provides official booking links."
     }
   ]
 }
