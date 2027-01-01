@@ -326,6 +326,15 @@
       "notes": "Multi-agent stock research toolkit (technical/fundamental/sentiment/risk scoring)"
     },
     {
+      "repo": "DZRWorks/codex-memory-guard",
+      "branch": "main",
+      "tool": "codex",
+      "type": "single",
+      "path": "plugins/codex-memory-guard/skills/codex-memory-guard/SKILL.md",
+      "category": "ai-agents",
+      "notes": "Diagnose duplicate MCP processes and memory use in Codex Desktop. Requires the full Codex plugin and Python 3.11+. Windows Auto Clean is optional."
+    },
+    {
       "repo": "simonlin1212/global-stock-data",
       "branch": "main",
       "tool": "claude",
