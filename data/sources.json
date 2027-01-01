@@ -333,6 +333,15 @@
       "path": "SKILL.md",
       "category": "stocks",
       "notes": "Single-skill repo: US/HK stock data toolkit (CBOE options, FINRA short volume, SEC EDGAR)"
+    },
+    {
+      "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+      "branch": "main",
+      "tool": "claude",
+      "type": "collection",
+      "match": ["SKILL.md"],
+      "includePrefix": "skills/",
+      "notes": "Akii SEO & AI Search Optimizer: MIT-licensed Claude Code skills for technical site audits, content planning, structured data and AI-search visibility. Claude Code access is required."
     }
   ]
 }
